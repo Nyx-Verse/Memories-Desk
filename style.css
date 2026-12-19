@@ -1,3 +1,22 @@
+/* PAGE BACKGROUND */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f58cbb;
+    overflow: hidden;
+}
+
+/* MAIN STAGE */
+.stage {
+    position: relative;
+    width: 708px;
+    height: 408px;
+}
+
+/* DESK */
 .desk {
     position: relative;
     width: 700px;
@@ -7,11 +26,79 @@
     z-index: 1;
 }
 
+/* DRAWERS */
 .drawer {
     position: absolute;
+    box-sizing: border-box;
     width: 300px;
     height: 150px;
     border: 3px solid green;
     background: #cccccc;
     z-index: 0;
+}
+
+/* MAGNIFYING GLASS */
+.magnifying-glass {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100px;
+    height: 100px;
+    background-color: rgba(173, 216, 230, 0.35);
+    border-radius: 50%;
+    border: 10px solid rgb(92, 82, 82);
+    box-sizing: border-box;
+    box-shadow: inset 0 0 15px rgba(255, 255, 255, 0.8);
+    z-index: 10;
+}
+
+/* MAGNIFYING GLASS HANDLE */
+.magnifying-glass::after {
+    content: "";
+    position: absolute;
+    top: 70px;
+    left: 69px;
+    width: 12px;
+    height: 55px;
+    background: rgb(77, 39, 4);
+    border-radius: 6px;
+    transform-origin: top center;
+    transform: rotate(-45deg);
+}
+
+/* OBJECTS */
+.object {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    background-image: url("candy.png");
+    background-size: 25px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* OBJECT POSITIONS */
+#website {
+    top: 40px;
+    left: 40px;
+}
+
+#drawing {
+    top: 280px;
+    left: 40px;
+}
+
+#map {
+    top: 160px;
+    left: 310px;
+}
+
+#list {
+    top: 40px;
+    left: 560px;
+}
+
+#song {
+    top: 280px;
+    left: 560px;
 }

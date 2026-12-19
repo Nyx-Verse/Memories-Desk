@@ -1,22 +1,54 @@
-\<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>magnify!</title>
+</head>
+<body>
 
-\<html lang="en">
-\<head>
-   \<meta charset="UTF-8">
-  \<meta name="viewport" content="width=device-width, initial-scale=1.0">
-   \<link rel="stylesheet" href="style.css">
-   \<title>Magnify! Memories Desk\</title>
-\</head>
-\<body>
+    <div class="stage">
 
-<!-- our desk will go here -->
-<div class="stage">
-    <div class="drawer"></div>
-    <div class="desk">
-        <div class="object"></div>
+        <!-- Drawers -->
+        <div class="drawer" id="website-drawer">
+            <p>A note for you</p>
+        </div>
+
+        <div class="drawer" id="drawing-drawer">
+            <p>a Drawing</p>
+        </div>
+
+        <div class="drawer" id="map-drawer">
+            <p>A special place</p>
+        </div>
+
+        <div class="drawer" id="list-drawer">
+            <p>A list</p>
+        </div>
+
+        <div class="drawer" id="song-drawer">
+            <p>Our song</p>
+        </div>
+
+        <!-- Desk -->
+        <div class="desk">
+
+            <!-- Objects -->
+            <div class="object" id="website"></div>
+            <div class="object" id="drawing"></div>
+            <div class="object" id="map"></div>
+            <div class="object" id="list"></div>
+            <div class="object" id="song"></div>
+
+            <!-- Magnifying Glass -->
+            <div class="magnifying-glass"></div>
+
+        </div>
+
     </div>
-</div>
 
-<script src="script.js"></script>
+    <script src="script.js"></script>
 
-\</body> \</html>
+</body>
+</html>
